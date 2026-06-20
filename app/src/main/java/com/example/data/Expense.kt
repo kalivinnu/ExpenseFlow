@@ -1,0 +1,16 @@
+package com.example.data
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "expenses")
+data class Expense(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    val title: String,
+    val amount: Double,
+    val isIncome: Boolean,
+    val category: String,
+    val timestamp: Long = System.currentTimeMillis(),
+    val communityPin: String? = null,
+    val spentBy: String = "You"
+)

@@ -1,0 +1,6 @@
+{
+  "name": "ExpenseFlow",
+  "description": "A elegant and simple home expense tracker for managing personal income, expenses, and monthly budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
